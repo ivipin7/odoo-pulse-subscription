@@ -23,3 +23,10 @@ server/node_modules
 *.njsproj
 *.sln
 *.sw?
+
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+*.env
+env.production
